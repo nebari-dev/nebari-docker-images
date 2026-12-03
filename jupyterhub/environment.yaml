@@ -15,3 +15,4 @@ dependencies:
     - nebari-jupyterhub-theme==2024.7.1
     - python-keycloak==0.26.1
     - jhub-apps==2025.11.1
+    - panel>=1.9.6,<1.10
